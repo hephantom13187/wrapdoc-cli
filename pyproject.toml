@@ -1,0 +1,9 @@
+[project]
+name = "wrapdoc-cli"
+version = "0.1.0"
+description = "Paragraph wrapper that preserves code blocks."
+authors = [{ name = "Cole Dawson" }]
+requires-python = ">=3.9"
+
+[project.scripts]
+wrapdoc = "cli:main"
